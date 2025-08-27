@@ -1,0 +1,2 @@
+ALGORITHMS = ["PPO", "A2C", "DQN"]
+SEEDS = [0, 42, 123]
